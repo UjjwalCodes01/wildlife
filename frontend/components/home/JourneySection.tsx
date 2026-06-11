@@ -2,6 +2,7 @@
 
 import { motion, useScroll, useTransform } from 'framer-motion';
 import { useRef } from 'react';
+import Link from 'next/link';
 
 export default function JourneySection() {
   const containerRef = useRef<HTMLDivElement>(null);
@@ -50,9 +51,9 @@ export default function JourneySection() {
             viewport={{ once: true }}
             transition={{ duration: 0.8, delay: 0.4 }}
           >
-            <button className="px-8 py-4 bg-gold text-ink font-serif tracking-widest uppercase text-sm font-semibold rounded hover:bg-cream transition-colors duration-300">
+            <Link href="/about" className="px-8 py-4 bg-gold text-ink font-serif tracking-widest uppercase text-sm font-semibold rounded hover:bg-cream transition-colors duration-300">
               Read the story
-            </button>
+            </Link>
           </motion.div>
         </div>
 

@@ -1,6 +1,7 @@
 'use client';
 
 import { motion } from 'framer-motion';
+import Link from 'next/link';
 
 const EXPEDITIONS = [
   {
@@ -36,10 +37,10 @@ export default function ExpeditionsSection() {
             <h2 className="text-sm font-sans tracking-[0.3em] uppercase text-gold mb-4">Join the Trail</h2>
             <h3 className="text-5xl md:text-7xl font-heading text-cream">Expeditions</h3>
           </div>
-          <button className="group flex items-center gap-2 text-cream hover:text-gold transition-colors font-sans uppercase tracking-widest text-sm border-b border-moss hover:border-gold pb-1">
+          <Link href="/expeditions" className="group flex items-center gap-2 text-cream hover:text-gold transition-colors font-sans uppercase tracking-widest text-sm border-b border-moss hover:border-gold pb-1">
             View all dates 
             <span className="transform group-hover:translate-x-2 transition-transform">→</span>
-          </button>
+          </Link>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">

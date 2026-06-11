@@ -1,6 +1,7 @@
 'use client';
 
 import { motion } from 'framer-motion';
+import Link from 'next/link';
 
 export default function FieldNotesSection() {
   return (
@@ -64,16 +65,17 @@ export default function FieldNotesSection() {
             are essential reading for anyone seeking to understand the soul of the forest.
           </motion.p>
           
-          <motion.button 
+          <motion.div
             initial={{ opacity: 0 }}
             whileInView={{ opacity: 1 }}
             viewport={{ once: true }}
             transition={{ duration: 0.8, delay: 0.4 }}
-            className="group flex items-center gap-3 text-gold font-sans uppercase tracking-[0.2em] text-sm hover:text-cream transition-colors"
           >
-            <span className="border-b border-gold group-hover:border-cream pb-1 transition-colors">Explore Books</span>
-            <span>&rarr;</span>
-          </motion.button>
+            <Link href="/books" className="group flex items-center gap-3 text-gold font-sans uppercase tracking-[0.2em] text-sm hover:text-cream transition-colors">
+              <span className="border-b border-gold group-hover:border-cream pb-1 transition-colors">Explore Books</span>
+              <span>&rarr;</span>
+            </Link>
+          </motion.div>
         </div>
 
       </div>

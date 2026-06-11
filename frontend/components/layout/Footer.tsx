@@ -22,10 +22,10 @@ export default function Footer() {
           <div className="col-span-1">
             <h4 className="font-sans text-xs tracking-[0.2em] text-cream/40 uppercase mb-6">Explore</h4>
             <ul className="flex flex-col gap-4">
-              {['About', 'The Terai', 'Expeditions', 'Field Notes'].map((item) => (
-                <li key={item}>
-                  <Link href={`/${item.toLowerCase().replace(' ', '-')}`} className="text-cream/80 hover:text-gold transition-colors font-sans text-sm">
-                    {item}
+              {[{name: 'About', href: '/about'}, {name: 'The Terai', href: '/the-terai'}, {name: 'Expeditions', href: '/expeditions'}, {name: 'Field Notes', href: '/books'}].map((item) => (
+                <li key={item.name}>
+                  <Link href={item.href} className="text-cream/80 hover:text-gold transition-colors font-sans text-sm">
+                    {item.name}
                   </Link>
                 </li>
               ))}
